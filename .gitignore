@@ -1,0 +1,16 @@
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Registros locais de sincronização, nunca publicar
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
+
+# Dependências e saídas locais, caso algo seja testado no futuro
+node_modules/
+dist/
