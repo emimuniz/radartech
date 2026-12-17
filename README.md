@@ -30,8 +30,9 @@ A curadoria da semana, com posts e vídeos de tecnologia:
 - Filtros por fonte e busca por texto
 - Contadores por plataforma
 - Vídeos do YouTube podem ser assistidos na própria página ou abertos no YouTube
+- Ao clicar em um post, abre um popup com o resumo, com botões para abrir o original, favoritar e marcar como lido ou visto
 
-Quando alguma fonte não pode ser lida publicamente numa semana, a página avisa com honestidade em vez de inventar conteúdo. Nesta edição, por exemplo, o X bloqueou a leitura pública sem login, então nenhum post de lá foi incluído.
+Nesta edição entraram 26 itens: LinkedIn, blogs oficiais do Google, YouTube e 8 posts do X. Quando alguma fonte não pode ser lida numa semana, a página avisa com honestidade em vez de inventar conteúdo.
 
 ## Como rodar localmente
 

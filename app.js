@@ -30,6 +30,20 @@
       .replace(/'/g, "&#39;");
   }
 
+  function summaryPreview(summary) {
+    var first = String(summary || "").split(/\n\s*\n/)[0].trim();
+    if (first.length <= 180) { return first; }
+    var cut = first.slice(0, 180);
+    var lastSpace = cut.lastIndexOf(" ");
+    return (lastSpace > 80 ? cut.slice(0, lastSpace) : cut).trim() + "…";
+  }
+
+  function summaryParagraphs(summary) {
+    return String(summary || "").split(/\n\s*\n/).map(function (paragraph) {
+      return '<p class="modal-summary">' + escapeHtml(paragraph.trim()) + "</p>";
+    }).join("");
+  }
+
   function normalizeText(value) {
     return String(value || "")
       .toLowerCase()
@@ -259,6 +273,9 @@
 
   var activeFilter = "todos";
   var searchTerm = "";
+  var postFavorites = storageGet("radarTech.postFavorites", {});
+  var postRead = storageGet("radarTech.postRead", {});
+  var modalPost = null;
 
   function youtubeId(url) {
     var match = String(url).match(/(?:youtube\.com\/(?:watch\?v=|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{6,})/);
@@ -311,23 +328,29 @@
       visible.length === 1 ? "1 item encontrado" : visible.length + " itens encontrados";
     document.getElementById("posts-empty").hidden = visible.length !== 0;
 
-    document.getElementById("posts-grid").innerHTML = visible.map(function (post, index) {
+    document.getElementById("posts-grid").innerHTML = visible.map(function (post) {
+      var index = DATA.posts.indexOf(post);
       var author = post.author ? '<p class="post-author">Por ' + escapeHtml(post.author) + "</p>" : "";
       var videoId = post.platform === "youtube" ? youtubeId(post.url) : null;
       var watchButton = videoId
         ? '<button class="btn" type="button" data-watch="' + index + '" data-video="' + escapeHtml(videoId) + '">▶ Assistir aqui</button>'
         : "";
-      var openLabel = post.platform === "youtube" ? "Abrir no YouTube" : "Ler na fonte";
-      return '<article class="post-card">' +
+      var openLabel = post.platform === "youtube" ? "Abrir no YouTube" : (post.platform === "x" ? "Abrir no X" : "Ler na fonte");
+      var flags = [];
+      if (postFavorites[post.url]) { flags.push("♥ favorito"); }
+      if (postRead[post.url]) { flags.push(post.platform === "youtube" ? "✓ visto" : "✓ lido"); }
+      return '<article class="post-card" data-open-post="' + index + '" tabindex="0" role="button" aria-label="Abrir resumo: ' + escapeHtml(post.title) + '">' +
         '<div class="post-top">' +
           '<span class="platform ' + escapeHtml(post.platform) + '">' + escapeHtml(PLATFORM_LABEL[post.platform] || post.platform) + "</span>" +
           '<span class="post-topic">' + escapeHtml(post.topic) + "</span>" +
         "</div>" +
         '<h3 class="post-title">' + escapeHtml(post.title) + "</h3>" +
         author +
-        '<p class="post-summary">' + escapeHtml(post.summary) + "</p>" +
+        '<p class="post-summary">' + escapeHtml(summaryPreview(post.summary)) + "</p>" +
+        (flags.length ? '<p class="post-flags">' + escapeHtml(flags.join(" · ")) + "</p>" : "") +
         '<div data-video-slot="' + index + '"></div>' +
         '<div class="post-actions">' +
+          '<button class="btn primary" type="button" data-summary="' + index + '">Resumo</button>' +
           watchButton +
           '<a class="btn" href="' + escapeHtml(post.url) + '" target="_blank" rel="noopener noreferrer">' + openLabel + " ↗</a>" +
         "</div>" +
@@ -349,7 +372,79 @@
         button.textContent = "Fechar vídeo";
       });
     });
+
+    document.querySelectorAll("[data-open-post]").forEach(function (card) {
+      card.addEventListener("click", function (event) {
+        if (event.target.closest("a, button")) { return; }
+        openPostModal(DATA.posts[Number(card.getAttribute("data-open-post"))]);
+      });
+      card.addEventListener("keydown", function (event) {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          openPostModal(DATA.posts[Number(card.getAttribute("data-open-post"))]);
+        }
+      });
+    });
+    document.querySelectorAll("[data-summary]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        openPostModal(DATA.posts[Number(button.getAttribute("data-summary"))]);
+      });
+    });
   }
+
+  function openPostModal(post) {
+    if (!post) { return; }
+    modalPost = post;
+    var videoId = post.platform === "youtube" ? youtubeId(post.url) : null;
+    var openLabel = post.platform === "youtube" ? "Abrir no YouTube" : (post.platform === "x" ? "Abrir no X" : "Abrir na fonte");
+    var isFav = Boolean(postFavorites[post.url]);
+    var isRead = Boolean(postRead[post.url]);
+    document.getElementById("modal-content").innerHTML =
+      '<div class="post-top">' +
+        '<span class="platform ' + escapeHtml(post.platform) + '">' + escapeHtml(PLATFORM_LABEL[post.platform] || post.platform) + "</span>" +
+        '<span class="post-topic">' + escapeHtml(post.topic) + "</span>" +
+      "</div>" +
+      '<h3 class="modal-title" id="modal-title">' + escapeHtml(post.title) + "</h3>" +
+      (post.author ? '<p class="post-author">Por ' + escapeHtml(post.author) + "</p>" : "") +
+      '<h4 class="modal-summary-title">Resumo pra você</h4>' +
+      summaryParagraphs(post.summary) +
+      (videoId ? '<iframe class="video-frame" src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(videoId) + '" title="Vídeo do YouTube" loading="lazy" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>' : "") +
+      '<div class="post-actions">' +
+        '<a class="btn primary" href="' + escapeHtml(post.url) + '" target="_blank" rel="noopener noreferrer">' + openLabel + " ↗</a>" +
+        '<button class="btn' + (isFav ? " is-fav" : "") + '" type="button" id="modal-fav" aria-pressed="' + isFav + '">' + (isFav ? "♥ Favorito" : "♡ Favoritar") + "</button>" +
+        '<button class="btn' + (isRead ? " is-on" : "") + '" type="button" id="modal-read" aria-pressed="' + isRead + '">' + (isRead ? "✓ " + (post.platform === "youtube" ? "Visto" : "Lido") : "Marcar como " + (post.platform === "youtube" ? "visto" : "lido")) + "</button>" +
+      "</div>";
+    document.getElementById("post-modal").hidden = false;
+    document.body.classList.add("modal-open");
+    document.getElementById("modal-close").focus();
+    document.getElementById("modal-fav").addEventListener("click", function () {
+      if (postFavorites[post.url]) { delete postFavorites[post.url]; } else { postFavorites[post.url] = true; }
+      storageSet("radarTech.postFavorites", postFavorites);
+      renderPosts();
+      openPostModal(post);
+    });
+    document.getElementById("modal-read").addEventListener("click", function () {
+      if (postRead[post.url]) { delete postRead[post.url]; } else { postRead[post.url] = true; }
+      storageSet("radarTech.postRead", postRead);
+      renderPosts();
+      openPostModal(post);
+    });
+  }
+
+  function closePostModal() {
+    document.getElementById("post-modal").hidden = true;
+    document.getElementById("modal-content").innerHTML = "";
+    document.body.classList.remove("modal-open");
+    modalPost = null;
+  }
+
+  document.getElementById("modal-close").addEventListener("click", closePostModal);
+  document.getElementById("post-modal").addEventListener("click", function (event) {
+    if (event.target === this) { closePostModal(); }
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && modalPost) { closePostModal(); }
+  });
 
   // ---------- Abas ----------
 

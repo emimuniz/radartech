@@ -6,14 +6,14 @@
 window.RADAR_TECH_DATA = {
   weekLabel: "Semana de 14 a 20 de dezembro de 2026",
   lessonAnchorDate: "2026-12-17",
-  xNote: "Nesta semana não foi possível ler posts públicos do X: o site bloqueou o acesso sem login e a busca pública não retornou posts legíveis. Nenhum post do X foi inventado para preencher a lista.",
+  xNote: "Nesta semana entraram 8 posts do X, com resumos em português e link para cada post original. Clique em qualquer post para abrir o popup com o resumo.",
   posts: [
     {
       platform: "linkedin",
       title: "Agent Engineering: A New Discipline",
       author: "LangChain",
       topic: "IA e agentes",
-      summary: "Define engenharia de agentes como o processo iterativo de refinar sistemas de LLM não determinísticos até experiências confiáveis em produção, em ciclos de construir, testar, lançar, observar e refinar. Também relaciona a disciplina a pensamento de produto e à escrita de prompts que orientam o comportamento do agente.",
+      summary: "Sabe quando um agente funciona lindamente na demonstração, mas a história muda em produção? A LangChain chama de engenharia de agentes o trabalho de transformar sistemas assim em experiências confiáveis, e tratar isso como uma disciplina própria chamou minha atenção.\n\nA ideia é iterativa: como sistemas de LLM, os modelos de linguagem por trás dos agentes, são não determinísticos e podem responder de jeitos diferentes a pedidos parecidos, o trabalho segue em ciclos de construir, testar, lançar, observar e refinar. Também entram pensamento de produto, para focar no que realmente importa para quem usa, e a escrita de prompts como forma de orientar o comportamento do agente.\n\nPara quem constrói com IA, fica o convite para enxergar prompt, produto e observação como partes do mesmo processo, não como etapas soltas. Vale abrir o original e reparar em como essa visão ajuda a pensar confiabilidade sem perder o ritmo de experimentação.",
       url: "https://www.linkedin.com/pulse/agent-engineering-new-discipline-langchain-27pzc"
     },
     {
@@ -21,7 +21,7 @@ window.RADAR_TECH_DATA = {
       title: "Agentic Software Factories: The Next Frontier of AI-Native Software Engineering",
       author: null,
       topic: "IA e agentes",
-      summary: "Explora fábricas de software onde agentes de IA colaboram para planejar, construir, testar, verificar e entregar software. Aborda planos de controle, orquestração multiagente, sandboxes isoladas, memória persistente, avaliações, observabilidade, segurança e governança.",
+      summary: "Imagina uma fábrica de software em que vários agentes de IA trabalham juntos do começo ao fim, em vez de um assistente ajudando só em uma tarefa isolada? É essa a ideia que chama atenção aqui, apresentada como uma próxima fronteira para uma engenharia de software mais nativa em IA.\n\nA proposta é que esses agentes colaborem para planejar, construir, testar, verificar e entregar software. E a conversa não fica só na autonomia: entram planos de controle e orquestração multiagente, ou seja, como coordenar quem faz o quê, sandboxes isoladas para executar tarefas em ambientes separados, memória persistente para manter contexto, e ainda avaliações, observabilidade, segurança e governança.\n\nPara o nosso dia a dia, o ponto mais interessante é pensar no que precisa existir ao redor dos agentes para isso funcionar com confiança. Vale abrir o original reparando em como essas peças se combinam e no equilíbrio entre dar autonomia e manter visibilidade e controle.",
       url: "https://www.youtube.com/watch?v=P1yknQEbxtA"
     },
     {
@@ -29,7 +29,7 @@ window.RADAR_TECH_DATA = {
       title: "James Gosling, Father of Java, Retires: The Career Paths of Programming Language Creators",
       author: "JVM Weekly",
       topic: "Linguagens de programação",
-      summary: "O trecho destaca Rich Hickey, criador do Clojure, linguagem funcional baseada em Lisp que roda na JVM. Também menciona a Cognitect, o banco de dados Datomic e a aquisição da empresa pela Nubank.",
+      summary: "A aposentadoria do James Gosling, conhecido como pai do Java, vira ponto de partida para olhar as trajetórias de quem criou linguagens de programação. É daquelas leituras que misturam história da computação com bastidores de carreira, sabe?\n\nUm dos nomes em destaque é Rich Hickey, criador do Clojure, linguagem funcional, centrada no uso de funções, baseada em Lisp e que roda na JVM, a máquina virtual associada ao Java. Também aparecem a Cognitect, o banco de dados Datomic e a aquisição da empresa pela Nubank, compondo um pedaço bem interessante dessa trajetória.\n\nVale abrir para ver como essas histórias se cruzam e o que elas contam sobre criar uma linguagem e sustentar um ecossistema ao redor dela. É especialmente curioso para quem usa JVM ou acompanha o Clojure de perto.",
       url: "https://www.linkedin.com/pulse/james-gosling-father-java-retires-career-paths-jvm-vol-skowro%C5%84ski-avkaf"
     },
     {
@@ -37,7 +37,7 @@ window.RADAR_TECH_DATA = {
       title: "Where Did This div Come From? (Clojure/Conj 2026)",
       author: "Patrick de Kruif",
       topic: "Clojure",
-      summary: "A palestra constrói um inspetor de código-fonte que conecta aplicação, navegador e editor em um único ciclo. Ao passar o cursor sobre um elemento, o editor salta para o Hiccup que o gerou, em uma demonstração ao vivo para aplicações renderizadas no servidor.",
+      summary: "Você já olhou para uma div na tela e pensou: tá, mas de onde você veio no código? O Patrick de Kruif leva essa pergunta bem a sério nesta palestra do Clojure/Conj 2026, e a resposta vira uma demonstração bem gostosa de acompanhar.\n\nEle constrói um inspetor de código-fonte que conecta aplicação, navegador e editor em um único ciclo. Ao passar o cursor sobre um elemento, o editor salta para o Hiccup que o gerou, sendo Hiccup um jeito de descrever a estrutura da página dentro do Clojure. Tudo isso aparece em demonstração ao vivo, voltada para aplicações renderizadas no servidor, aquelas em que a página já nasce montada do lado do servidor.\n\nPara quem gosta de ferramentas de desenvolvimento e de encurtar o caminho entre ver um problema e achar o código, vale abrir e acompanhar o ciclo funcionando. Preste atenção em como a navegação muda quando navegador e editor conversam direto.",
       url: "https://www.youtube.com/watch?v=wavUhyHLBq8"
     },
     {
@@ -45,7 +45,7 @@ window.RADAR_TECH_DATA = {
       title: "How to Launch a Credit Card Product as a Fintech",
       author: null,
       topic: "Fintech",
-      summary: "Guia prático para construir, lançar e escalar um programa moderno de cartão de crédito em uma fintech. Descreve o ecossistema envolvido, incluindo processadores emissores, ledgers, redes de pagamento, conformidade, fraude e atendimento ao cliente.",
+      summary: "Lançar um cartão de crédito parece simples para quem só vê o plástico ou o aplicativo, mas por trás tem um ecossistema inteiro funcionando. Esse guia prático mostra o caminho para construir, lançar e escalar um programa moderno de cartão em uma fintech.\n\nEle descreve as peças envolvidas: processadores emissores, que ajudam a emitir e operar os cartões, ledgers, os registros que controlam saldos e movimentações, e redes de pagamento, que conectam as transações. Também entram conformidade, para seguir as regras do setor, o cuidado com fraude e atendimento ao cliente, que sustenta a experiência quando algo sai do esperado.\n\nPara quem trabalha com produto ou engenharia em fintech, é um mapa útil para entender onde o software encosta em operação, risco e regulação. Ao abrir o original, vale prestar atenção em como essas peças se relacionam, e não só em cada uma isolada.",
       url: "https://www.linkedin.com/pulse/how-launch-credit-card-product-fintech-episode-six-unrfe"
     },
     {
@@ -53,7 +53,7 @@ window.RADAR_TECH_DATA = {
       title: "Building Distributed Systems Beyond Microservices",
       author: null,
       topic: "Sistemas distribuídos",
-      summary: "Explica que empresas que dizem construir microsserviços estão, na prática, construindo sistemas distribuídos. Define esse tipo de sistema e discute limitações de um único servidor, como CPU, memória, armazenamento e ponto único de falha.",
+      summary: "Tem uma ideia aqui que eu achei ótima para desarmar modinha: muita empresa que diz estar construindo microsserviços está, na prática, construindo sistemas distribuídos. É um convite para olhar menos para o rótulo e mais para o problema real.\n\nA explicação define sistema distribuído, quando partes diferentes trabalham juntas para entregar um serviço, e volta ao básico: o que acontece quando tudo depende de um único servidor. Entram limites bem concretos de CPU, a capacidade de processamento, de memória e de armazenamento, além do risco do ponto único de falha, quando esse servidor cai e leva o sistema junto.\n\nÉ uma leitura boa para quem está estudando arquitetura ou avaliando se microsserviços fazem sentido no seu contexto. Ao abrir o original, vale observar como essa definição muda a conversa sobre escala e confiabilidade.",
       url: "https://www.linkedin.com/posts/tech-savvy-mani_distributedsystems-systemdesign-softwarearchitecture-activity-7470074861231550464-RhZw"
     },
     {
@@ -61,7 +61,7 @@ window.RADAR_TECH_DATA = {
       title: "Distributed Systems Explained: Microservices, Kafka & Circuit Breaker",
       author: null,
       topic: "Sistemas distribuídos",
-      summary: "Sessão prática sobre sistemas distribuídos e arquitetura backend, dos limites dos monolitos em escala a microsserviços e comunicação síncrona e assíncrona. Também aborda RabbitMQ, Kafka, circuit breakers, filas de mensagens mortas e o desenho de um sistema de entrega de comida.",
+      summary: "Sabe quando um sistema cresce e aquela aplicação única começa a pedir socorro? Essa sessão prática parte justamente dos limites dos monolitos em escala para explicar, com calma, por que tanta gente acaba olhando para sistemas distribuídos e para a arquitetura de backend.\n\nNo caminho, ela passa por microsserviços, que dividem o sistema em partes menores, e pela diferença entre comunicação síncrona, quando uma parte espera a resposta da outra, e assíncrona, quando a mensagem segue e a resposta vem depois. Também entram RabbitMQ e Kafka, ferramentas ligadas a mensagens e eventos, circuit breakers, que funcionam como um disjuntor para interromper chamadas problemáticas, e filas de mensagens mortas, onde ficam mensagens que não puderam ser processadas.\n\nO fechamento com o desenho de um sistema de entrega de comida ajuda a amarrar a teoria em um exemplo concreto. Ao abrir o vídeo, vale acompanhar como cada escolha aparece nesse desenho e o que ela resolve na prática.",
       url: "https://www.youtube.com/watch?v=xOv7ziTmjww"
     },
     {
@@ -69,7 +69,7 @@ window.RADAR_TECH_DATA = {
       title: "The linear software engineering career path is dead.",
       author: "Chikeziem Nwadinobi",
       topic: "Carreira",
-      summary: "Argumenta que a trajetória linear e previsível da engenharia de software ficou ultrapassada na era da IA e do trabalho fracionado. Aponta maior demanda por engenheiros de produto e arquitetos de sistemas capazes de lidar com ambiguidade.",
+      summary: "Se o caminho certinho de subir um degrau por vez na carreira já não parece explicar o nosso trabalho, a provocação do Chikeziem Nwadinobi pode render uma boa conversa. Para ele, a trajetória linear e previsível da engenharia de software ficou ultrapassada.\n\nEle liga essa mudança à era da IA e ao trabalho fracionado, modelo mais flexível de atuação, que foge da escada única e certinha. Nesse cenário, aponta maior demanda por engenheiros de produto, mais próximos do problema e das decisões do produto, e por arquitetos de sistemas, que enxergam como as peças se encaixam. O ponto em comum é saber lidar com ambiguidade, quando o caminho não vem todo definido.\n\nVale abrir para pensar, com calma, quais habilidades fazem sentido cultivar daqui para frente e ver como ele sustenta essa tese.",
       url: "https://www.linkedin.com/posts/chikeziem-nwadinobi-43b871151_softwareengineering-careergrowth-techleadership-activity-7422998340759420928-0OoK"
     },
     {
@@ -77,7 +77,7 @@ window.RADAR_TECH_DATA = {
       title: "Software Engineer Roadmap 2026: Skills You MUST Learn to Get Hired!",
       author: null,
       topic: "Carreira",
-      summary: "Roadmap visual de habilidades para engenharia de software, incluindo linguagens de programação, estruturas de dados e algoritmos, fundamentos de computação e bancos de dados. Também cobre design de software, Git e GitHub, Docker, CI/CD, AWS e Linux, com uma ordem recomendada de aprendizado.",
+      summary: "Para quem está montando um plano de estudos ou quer conferir se não está deixando nada importante para trás, esse roadmap visual de engenharia de software para 2026 organiza as habilidades numa ordem recomendada de aprendizado.\n\nEle começa pelas bases, como linguagens de programação, estruturas de dados e algoritmos, fundamentos de computação e bancos de dados. Depois avança para design de software e ferramentas do dia a dia, como Git e GitHub para versionar código, Docker para empacotar aplicações, CI/CD para automatizar testes e entregas, além de AWS e Linux.\n\nÉ útil como checklist para priorizar o próximo passo, sem tentar estudar tudo ao mesmo tempo. Ao abrir o original, vale olhar a sequência completa e adaptar para o seu momento, em vez de seguir a lista como uma obrigação rígida.",
       url: "https://www.youtube.com/shorts/DYKfeebFhHw"
     },
     {
@@ -85,7 +85,7 @@ window.RADAR_TECH_DATA = {
       title: "Introducing Agentic Engineering: AI-Driven Software Development",
       author: null,
       topic: "IA e agentes",
-      summary: "Apresenta a engenharia agêntica como uma abordagem em que agentes de IA assumem grande parte da implementação. Nesse fluxo, humanos definem a intenção e se concentram em orquestração, arquitetura, verificação e governança.",
+      summary: "Já ouviu falar em engenharia agêntica? A proposta aqui é bem direta: em vez de a pessoa escrever quase todo o código, agentes de IA assumem grande parte da implementação.\n\nNesse fluxo, o trabalho humano muda de lugar. A gente define a intenção, ou seja, o que precisa ser construído e por quê, e se concentra em orquestração, que é coordenar os agentes, arquitetura, verificação do que foi entregue e governança, as regras e limites do processo.\n\nPara quem programa todo dia, o interessante é pensar no que sobra de mais humano e estratégico nesse cenário, e no que exige ainda mais critério. Abre o original para ver como essa divisão de papéis é apresentada e se ela faz sentido para o seu contexto.",
       url: "https://www.linkedin.com/posts/wongbp_ai-agenticengineering-softwarearchitecture-activity-7457774179090595840-32r1"
     },
     {
@@ -93,7 +93,7 @@ window.RADAR_TECH_DATA = {
       title: "AI Agents Explained in 5 Minutes: Loops, Patterns & Production Architecture",
       author: null,
       topic: "IA e agentes",
-      summary: "Guia sobre arquitetura, padrões de design, engenharia de loops e proteções de segurança de agentes de IA. Aborda o ciclo pensar, agir e observar, componentes como LLM, ferramentas e memória, padrões agênticos e falhas comuns em produção.",
+      summary: "Se você quer finalmente amarrar o que é um agente de IA sem enrolação, esse guia promete ir direto ao ponto: arquitetura, padrões de design e o que muda quando a brincadeira vai para produção.\n\nEle passa pelo ciclo pensar, agir e observar, que é o loop em que o agente planeja um passo, usa uma ferramenta e confere o resultado antes de continuar. Também apresenta as peças principais, como o LLM, que é o modelo de linguagem, as ferramentas que ele pode chamar e a memória, além de padrões agênticos, proteções de segurança e falhas comuns em produção.\n\nÉ um bom mapa inicial para quem está começando ou quer revisar conceitos antes de desenhar um agente. Ao abrir o original, presta atenção em como os loops são organizados, porque é ali que muita coisa costuma quebrar.",
       url: "https://www.youtube.com/watch?v=thhuOi8oCxk"
     },
     {
@@ -101,7 +101,7 @@ window.RADAR_TECH_DATA = {
       title: "We're proud to welcome Nubank as a sponsor of Func Prog Conf 2026!",
       author: "Functional Software Stockholm AB",
       topic: "Clojure e Datomic",
-      summary: "Anuncia o Nubank como patrocinador da Func Prog Conf 2026 e destaca que seus sistemas centrais são construídos com Clojure e Datomic. Também menciona a aquisição da Cognitect e o apoio do banco à linguagem, à comunidade e ao Datomic.",
+      summary: "Tem notícia boa para quem gosta de programação funcional: o Nubank entrou como patrocinador da Func Prog Conf 2026, e a Functional Software Stockholm AB fez questão de celebrar a novidade.\n\nO ponto que chama atenção é que os sistemas centrais do banco são construídos com Clojure, uma linguagem funcional, e Datomic, um banco de dados pensado para guardar o histórico das informações. Também entram na história a aquisição da Cognitect e o apoio do Nubank à linguagem, à comunidade e ao próprio Datomic.\n\nPara uma engenheira brasileira, é legal ver uma empresa daqui sustentando uma stack menos comum em escala grande. Vale abrir o original para sentir o tom do anúncio e o que esse patrocínio sinaliza para a comunidade.",
       url: "https://www.linkedin.com/posts/functional-software-ab_were-proud-to-welcome-nubank-as-a-sponsor-activity-7513131111502503936-sLI_"
     },
     {
@@ -109,7 +109,7 @@ window.RADAR_TECH_DATA = {
       title: "How autonomous agents are reshaping software engineering",
       author: "Blog do Google",
       topic: "IA e agentes",
-      summary: "Varun Mohan, líder do Google Antigravity, conta como usa a ferramenta e como sua equipe coordena vários modelos de fronteira em uma mesma tarefa. A conversa também trata de recursos agênticos recentes e dos rumos do desenvolvimento de software.",
+      summary: "Agentes autônomos mexendo com o jeito de programar é o assunto que não sai da nossa mesa, e aqui quem conta é Varun Mohan, líder do Google Antigravity, falando da própria rotina com a ferramenta.\n\nEle mostra como ele e a equipe coordenam vários modelos de fronteira, ou seja, os modelos de IA mais avançados do momento, trabalhando juntos numa mesma tarefa. A conversa também passa pelos recursos agênticos mais recentes, aqueles em que a IA não só sugere código, mas executa passos com mais autonomia, e pelo que isso pode significar para os rumos do desenvolvimento de software.\n\nÉ especialmente curioso para comparar com o nosso fluxo do dia a dia: onde a autonomia ajuda, onde precisa de supervisão e como dividir o trabalho entre modelos. Abre o original para ver os exemplos dele com calma.",
       url: "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
     },
     {
@@ -117,7 +117,7 @@ window.RADAR_TECH_DATA = {
       title: "Sky’s the limit: How businesses across every industry are taking advantage of Google Cloud",
       author: "Blog do Google",
       topic: "Computação em nuvem",
-      summary: "Mostra empresas de vários setores usando o Google Cloud, com foco em serviços financeiros que buscam modernizar sistemas e modelos de negócio. Cita instituições financeiras que já usam a tecnologia de nuvem da empresa.",
+      summary: "Olha que interessante para quem vive ouvindo falar de migração para a nuvem: empresas de vários setores estão usando o Google Cloud, e o destaque aqui vai para o mundo financeiro, que costuma ser bem cauteloso com mudança.\n\nA ideia central é mostrar como instituições financeiras já estão usando essa tecnologia para modernizar sistemas antigos e também repensar o próprio modelo de negócio, não só trocar servidor por nuvem. Vale abrir o original para ver quais instituições são citadas e como cada caso é apresentado.\n\nPara quem trabalha com software, é um bom termômetro de como setores regulados e cheios de sistema legado estão lidando com essa transição. Ao ler, repara no que é modernização de verdade e no que é só mudança de infraestrutura.",
       url: "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/skys-the-limit-how-businesses-across-every-industry-are-taking-advantage-of-google-cloud/"
     },
     {
@@ -125,7 +125,7 @@ window.RADAR_TECH_DATA = {
       title: "Under the Hood: Universal Commerce Protocol (UCP)",
       author: "Amit Handa",
       topic: "Comércio agêntico",
-      summary: "Apresenta o Universal Commerce Protocol, padrão de código aberto para comércio agêntico entre superfícies de consumo, empresas e provedores de pagamento. O protocolo busca interoperar com a infraestrutura de varejo existente e com o Agent Payments Protocol para pagamentos seguros.",
+      summary: "Comércio agêntico é um daqueles temas que estão aparecendo cada vez mais, e aqui a conversa desce para a parte dos bastidores. Amit Handa apresenta o Universal Commerce Protocol, o UCP, um padrão de código aberto pensado para conectar superfícies de consumo, empresas e provedores de pagamento.\n\nSuperfícies de consumo são os lugares e interfaces onde a compra acontece, e a proposta do protocolo é fazer essas pontas conversarem de um jeito comum. Ele busca interoperar, ou seja, funcionar junto, com a infraestrutura de varejo que já existe e também com o Agent Payments Protocol, voltado para pagamentos seguros.\n\nPara quem trabalha com integrações, pagamentos ou varejo, vale abrir o original para ver como essa conversa entre sistemas é desenhada e como o UCP se encaixa no que já existe. É o tipo de leitura que ajuda a enxergar as decisões de compatibilidade logo no começo.",
       url: "https://developers.googleblog.com/under-the-hood-universal-commerce-protocol-ucp"
     },
     {
@@ -133,7 +133,7 @@ window.RADAR_TECH_DATA = {
       title: "Cloud Covered: What was new with Google Cloud in February",
       author: "Blog do Google",
       topic: "Computação em nuvem",
-      summary: "Resume novidades do Google Cloud e explica o conceito de nuvem híbrida, com servidores parte no provedor e parte no data center da empresa. Menciona uma plataforma para construir e executar aplicações nos dois ambientes com experiência consistente.",
+      summary: "Para quem gosta de acompanhar o Google Cloud sem precisar caçar anúncio por anúncio, essa retrospectiva de fevereiro reúne as novidades em um lugar só. Um dos pontos que mais chamam atenção é a explicação sobre nuvem híbrida.\n\nA ideia é simples de visualizar: parte dos servidores fica no provedor de nuvem e parte continua no data center da própria empresa, que é a estrutura onde ela mantém seus equipamentos. O texto também menciona uma plataforma para construir e executar aplicações nos dois ambientes com uma experiência consistente, sem tratar cada lado como um mundo totalmente separado.\n\nVale abrir o original para ver o conjunto das novidades e entender melhor essa proposta híbrida. Para quem trabalha com infraestrutura ou backend, é um bom ponto de partida para pensar em quando faz sentido manter parte da operação dentro de casa e parte na nuvem.",
       url: "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-february/"
     },
     {
@@ -141,7 +141,7 @@ window.RADAR_TECH_DATA = {
       title: "Add backend logic to real-time data with Firebase and Google App Engine",
       author: "Google Developers Blog",
       topic: "Backend",
-      summary: "Mostra como conectar uma aplicação do Google App Engine ao Firebase para executar lógica de backend sobre dados em tempo real. O tutorial usa um aplicativo Android de lista de tarefas como exemplo.",
+      summary: "Sabe quando o aplicativo atualiza os dados em tempo real, mas você ainda precisa de uma lógica rodando no servidor para tratar essas informações? É esse cenário que o Google Developers Blog explora ao mostrar como conectar uma aplicação do Google App Engine ao Firebase.\n\nA ideia é executar lógica de backend, ou seja, a parte que roda fora do aparelho e cuida das regras e do processamento, sobre dados em tempo real. Para deixar o caminho mais concreto, o tutorial usa um aplicativo Android de lista de tarefas como exemplo, um caso simples de acompanhar enquanto você entende a conexão entre as peças.\n\nSe você trabalha com backend ou com aplicativos que precisam lidar com dados que mudam o tempo todo, vale abrir o original e seguir o exemplo com calma, observando onde fica cada responsabilidade. Lista de tarefas parece simples, mas justamente por isso ajuda a enxergar o desenho sem se perder no domínio.",
       url: "https://developers.googleblog.com/en/add-backend-logic-to-real-time-data-with-firebase-and-google-app-engine/"
     },
     {
@@ -149,8 +149,72 @@ window.RADAR_TECH_DATA = {
       title: "How 3 engineers found careers and community at Google",
       author: "Blog do Google",
       topic: "Carreira",
-      summary: "Conta como três engenheiras do Google construíram suas carreiras e encontraram comunidade, em conversas ligadas à Grace Hopper Celebration. O trecho apresenta suas trajetórias até a engenharia e a importância da comunidade.",
+      summary: "Tem leitura que é menos sobre uma ferramenta nova e mais sobre o caminho até aqui, e essa vai por aí. O Blog do Google conta como três engenheiras construíram suas carreiras e encontraram comunidade, em conversas ligadas à Grace Hopper Celebration.\n\nO foco está nas trajetórias delas até a engenharia e na importância de ter uma comunidade ao longo desse percurso. É aquele lembrete de que carreira técnica também se faz com troca, referência e gente com quem compartilhar dúvidas e conquistas, não só com estudo e entrega.\n\nVale abrir o original para conhecer cada história nos detalhes e reparar nos momentos em que a comunidade fez diferença. Pode ser uma leitura gostosa para quem está começando, mudando de área ou procurando se sentir menos sozinha na profissão.",
       url: "https://blog.google/company-news/inside-google/googlers/how-3-engineers-found-careers-and-community-at-google/"
+    },
+    {
+      platform: "x",
+      title: "Entrevistas técnicas focadas em arquitetura",
+      author: "Derfin (@derfinman4)",
+      topic: "carreira em tecnologia",
+      summary: "Se você já saiu de uma entrevista técnica achando que ela media mais memorização do que trabalho de verdade, essa reflexão do Derfin pode render uma boa conversa. Ele defende que as entrevistas atuais priorizem arquitetura e engenharia de software.\n\nA proposta é apostar numa conversa franca sobre esses temas. Arquitetura, aqui, envolve como um sistema é organizado, como as partes se relacionam e quais escolhas fazem sentido para o problema, então não basta decorar uma resposta pronta. Segundo ele, nesse formato fica difícil trapacear com IA sem que isso fique óbvio.\n\nVale abrir o original para acompanhar o raciocínio completo e pensar no que você perguntaria, ou gostaria que perguntassem, numa entrevista assim. Também é uma leitura interessante para quem entrevista e quer avaliar julgamento técnico de um jeito mais próximo do dia a dia.",
+      url: "https://x.com/derfinman4/status/2133564944104800264"
+    },
+    {
+      platform: "x",
+      title: "Produto e suporte abrindo pull requests com agentes",
+      author: "Bruno Cordista (@brunocordista)",
+      topic: "engenharia de software e IA",
+      summary: "Olha só que mudança curiosa na forma de trabalhar: na empresa alemã epilot, os repositórios foram abertos para gente de produto, design, suporte e Customer Success, com agentes de IA escrevendo o código. A ideia chama atenção porque muda quem consegue propor uma alteração, sem necessariamente passar antes por uma fila de pedidos para engenharia.\n\nO Bruno Cordista também traz dados sobre o aumento dos pull requests e do tempo de aprovação. Pull request é aquela proposta de mudança que entra para revisão antes de ser incorporada ao código, então, se mais propostas chegam, alguém precisa olhar, comentar e aprovar. Pelo relato, a fila de revisão virou o novo gargalo.\n\nPara quem programa, vale abrir o original para ver esses dados com calma e pensar no equilíbrio entre abrir a contribuição e manter uma revisão cuidadosa. É um bom caso para discutir onde o trabalho realmente acumula quando produzir código fica mais rápido.",
+      url: "https://x.com/brunocordista/status/2133526157685305759"
+    },
+    {
+      platform: "x",
+      title: "Código barato muda o papel da engenharia",
+      author: "Thiago Marinho (@tgmarinho)",
+      topic: "engenharia de software e IA",
+      summary: "Quando a IA ajuda a gerar código bem rapidinho, é tentador achar que construir software ficou fácil em todos os sentidos. Thiago Marinho faz uma distinção simples e muito boa para esfriar essa empolgação: depende bastante de para quem esse software existe.\n\nNum projeto pessoal, arquitetura, o jeito como as peças se organizam, e testes podem importar menos, porque o impacto de algo sair errado é pequeno e limitado. Já num produto usado por milhares de pessoas, o código importa muito. Para ele, a IA barateou a produção de código, mas não barateou a engenharia nem a construção de produto.\n\nPara quem trabalha com engenharia de software, o recado é um alívio e um alerta ao mesmo tempo: gerar código é só uma parte do trabalho. Vale abrir o original para acompanhar essa comparação e pensar onde, no seu dia a dia, o esforço continua morando depois que o código já foi escrito.",
+      url: "https://x.com/tgmarinho/status/2133371851963314384"
+    },
+    {
+      platform: "x",
+      title: "Software factory como nome de marketing",
+      author: "João Alvarenga (@alvarengajv_)",
+      topic: "engenharia de software e IA",
+      summary: "Tem termo novo em tecnologia que a gente ouve tanto que, de repente, parece que ele sempre existiu. João Alvarenga resolveu cutucar um deles: software factory, algo como fábrica de software, nome que ele considera mais marketing do que novidade de verdade.\n\nNa visão dele, o que existe por trás do rótulo são empresas tentando vender um fluxo de trabalho assistido por IA um pouco mais maduro. Ou seja, processos que já existiam ganham um nome chamativo, e a embalagem pode fazer parecer que surgiu uma forma totalmente nova de construir software.\n\nÉ uma leitura útil para manter o pé no chão quando aparece uma promessa nova na área. Ao abrir o original, vale observar como ele separa o que é mudança real no processo do que é só troca de nome, e levar essa pergunta para a próxima ferramenta ou metodologia que cruzar seu caminho.",
+      url: "https://x.com/alvarengajv_/status/2133358041495904634"
+    },
+    {
+      platform: "x",
+      title: "Agentes de IA e o REPL do Clojure",
+      author: "Conao3 (@conao_3)",
+      topic: "Clojure e agentes de IA",
+      summary: "Quem programa em Clojure sabe que muito do trabalho acontece conversando com o código enquanto ele roda. Conao3 levanta um problema sério justamente aí: agentes de IA escrevendo Clojure sem usar o REPL do jeito que programadores experientes usam.\n\nO REPL é esse ambiente interativo em que a pessoa testa trechos, inspeciona valores e descobre o formato real dos dados, em vez de só imaginar como eles são. Segundo o autor, os agentes não fazem esse vai e volta como os humanos, então acabam escrevendo código apenas pela intuição.\n\nPara quem usa agentes para programar, a reflexão vale mesmo fora do Clojure: quanto do nosso trabalho depende de feedback rápido do ambiente, e não só de gerar texto plausível? Vale abrir o original para ver como ele formula essa crítica e pensar no que um agente precisaria enxergar para trabalhar melhor ao nosso lado.",
+      url: "https://x.com/conao_3/status/2133577091031388515"
+    },
+    {
+      platform: "x",
+      title: "Por que o Nubank escolheu Clojure e Datomic",
+      author: "Peter Strömberg aka PEZ (@pappapez)",
+      topic: "Clojure e Datomic",
+      summary: "Histórias de escolha de tecnologia sempre rendem uma boa conversa, ainda mais quando envolvem uma aposta fora do caminho mais comum. Peter Strömberg comenta um vídeo sobre por que o Nubank escolheu Clojure e Datomic, e faz uma conexão que deixa o assunto ainda mais interessante.\n\nEle relaciona o caso ao ensaio Beating the Averages, de Paul Graham, e destaca um padrão curioso: novamente, a vantagem competitiva aparece ligada a uma linguagem da família Lisp, grupo do qual o Clojure faz parte. A graça está em pensar na escolha técnica não só como gosto pessoal, mas como parte da estratégia.\n\nVale abrir o original para ver como essa relação é construída e o que o vídeo traz sobre a decisão do Nubank. Mesmo para quem nunca usou Clojure ou Datomic, é um convite bom para refletir sobre quando uma ferramenta menos óbvia pode virar diferencial.",
+      url: "https://x.com/pappapez/status/2133173447886807167"
+    },
+    {
+      platform: "x",
+      title: "Stripe e as APIs do futuro",
+      author: "Alex Immerman (@aleximm)",
+      topic: "fintech e agentes de IA",
+      summary: "Já pensou em como uma API muda quando quem a usa é um agente de IA, e não só uma pessoa programando? Alex Immerman compartilhou uma análise sobre como a Stripe está construindo APIs voltadas para agentes, com uma tese bem ambiciosa por trás.\n\nResumindo a ideia, ele afirma que as APIs do futuro serão construídas sobre a base da Stripe. É o tipo de frase que pede calma: vale ver quais argumentos sustentam essa confiança e o que, exatamente, está sendo proposto para esse futuro.\n\nSe você constrói ou integra APIs, abre o original com curiosidade e um pé atrás saudável. O mais interessante é observar como essa visão pode afetar o jeito de desenhar interfaces quando o outro lado também é um software agindo por conta própria.",
+      url: "https://x.com/aleximm/status/2133578869735395407"
+    },
+    {
+      platform: "x",
+      title: "Agentes confiáveis são problema de sistemas distribuídos",
+      author: "Savi Saluwadana (@savisaluwadana)",
+      topic: "sistemas distribuídos e agentes de IA",
+      summary: "Sabe quando um agente de IA funciona na demonstração, mas fica a dúvida sobre o que acontece quando algo dá errado? Savi Saluwadana chama atenção justamente para esse ponto: chamar uma API pode ser fácil, tornar o agente confiável é outra história.\n\nO problema aparece nos retries, as novas tentativas depois de uma falha, nas requisições duplicadas, nas falhas parciais, quando só parte do caminho funciona, além de permissões e recuperação. Para o autor, isso é, no fundo, um problema clássico de sistemas distribuídos, aqueles em que várias partes precisam conversar e se coordenar.\n\nPara quem já trabalha com backend, a graça está em reconhecer problemas antigos com uma roupa nova e perceber que décadas desse conhecimento voltam a ser úteis. Vale abrir o original para acompanhar esse raciocínio e pensar onde essas preocupações apareceriam nos seus próprios agentes.",
+      url: "https://x.com/savisaluwadana/status/2133507408408510906"
     }
   ],
   lessons: [
