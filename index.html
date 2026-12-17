@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Radar Tech: uma lição de tecnologia por dia e uma curadoria semanal de posts e vídeos.">
+  <meta name="color-scheme" content="light dark">
+  <title>Radar Tech</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='none' stroke='%237c5cff' stroke-width='8'/%3E%3Ccircle cx='50' cy='50' r='10' fill='%237c5cff'/%3E%3Cpath d='M50 50 L82 24' stroke='%2322c3aa' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 100 100" role="img" aria-label="">
+            <circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" stroke-width="7" opacity="0.45"></circle>
+            <circle cx="50" cy="50" r="24" fill="none" stroke="currentColor" stroke-width="6" opacity="0.7"></circle>
+            <circle cx="50" cy="50" r="8" fill="currentColor"></circle>
+            <path d="M50 50 L80 26" stroke="currentColor" stroke-width="8" stroke-linecap="round"></path>
+            <circle cx="80" cy="26" r="7" fill="currentColor"></circle>
+          </svg>
+        </span>
+        <div>
+          <h1>Radar Tech</h1>
+          <p class="tagline">Aprenda um conceito de tecnologia por dia e acompanhe os posts da semana.</p>
+        </div>
+      </div>
+      <nav class="tabs" role="tablist" aria-label="Seções do Radar Tech">
+        <button id="tab-lesson" class="tab is-active" role="tab" aria-selected="true" aria-controls="panel-lesson" data-tab="lesson">
+          Você sabia?
+          <span class="tab-hint">lição do dia</span>
+        </button>
+        <button id="tab-posts" class="tab" role="tab" aria-selected="false" aria-controls="panel-posts" data-tab="posts">
+          Posts
+          <span class="tab-hint">curadoria da semana</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="panel-lesson" role="tabpanel" aria-labelledby="tab-lesson">
+      <div class="lesson-meta-row">
+        <p class="eyebrow" id="lesson-date-label">Lição do dia</p>
+        <div class="streak" id="streak-box" title="Sequência de dias aprendendo neste navegador">
+          <span aria-hidden="true">🔥</span>
+          <span id="streak-text">Sequência: 0 dias</span>
+        </div>
+      </div>
+
+      <article class="card lesson-card" id="lesson-card"></article>
+
+      <section class="history" aria-labelledby="history-title">
+        <h2 id="history-title">Lições anteriores</h2>
+        <p class="muted">Revisite os temas dos últimos dias. Favoritos e sequência ficam salvos só neste navegador.</p>
+        <div class="history-grid" id="history-grid"></div>
+      </section>
+    </section>
+
+    <section id="panel-posts" role="tabpanel" aria-labelledby="tab-posts" hidden>
+      <div class="posts-head">
+        <div>
+          <p class="eyebrow" id="week-label">Curadoria semanal</p>
+          <h2 class="posts-title">Posts e vídeos da semana</h2>
+          <p class="muted">Resumos em português, com link para a fonte original.</p>
+        </div>
+        <div class="counters" id="counters" aria-label="Contadores por plataforma"></div>
+      </div>
+
+      <div class="notice" id="x-notice" role="note"></div>
+
+      <div class="toolbar">
+        <div class="filters" id="filters" role="group" aria-label="Filtrar por fonte"></div>
+        <label class="search">
+          <span class="sr-only">Buscar nos posts</span>
+          <input type="search" id="search-input" placeholder="Buscar por título, tema ou autor" autocomplete="off">
+        </label>
+      </div>
+
+      <p class="muted result-count" id="result-count" aria-live="polite"></p>
+      <div class="posts-grid" id="posts-grid"></div>
+      <p class="empty" id="posts-empty" hidden>Nenhum post combina com esse filtro e essa busca. Tente limpar a busca.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>Radar Tech, feito para aprender um pouquinho todo dia.</p>
+      <p>Criado por <a href="https://github.com/emimuniz" target="_blank" rel="noopener noreferrer">Emillyn Muniz</a></p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
